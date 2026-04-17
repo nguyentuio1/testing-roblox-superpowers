@@ -1,5 +1,5 @@
 [package]
-name = "nguyentuio1/TestingSuperpowersFeatures"
+name = "nguyentuio1/testing-superpowers-features"
 version = "0.1.0"
 registry = "https://github.com/UpliftGames/wally-index"
 realm = "shared"
@@ -9,4 +9,3 @@ Jest = "jsdotlua/jest@3.10.0"
 Promise = "evaera/promise@4.0.0"
 
 [dev-dependencies]
-TestService = "roblox/test-ez@0.0.0"  # optional peer
