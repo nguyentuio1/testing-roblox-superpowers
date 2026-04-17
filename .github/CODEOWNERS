@@ -1,0 +1,15 @@
+# Repository CODEOWNERS
+# See https://docs.github.com/en/repositories/managing-your-repositories-settings-and-security/customizing-your-repository/about-code-owners
+
+# Defaults
+*                   @nguyentuio1/engineering
+
+# Ownership by area
+/src/server/        @nguyentuio1/backend
+/src/client/        @nguyentuio1/frontend
+/src/shared/        @nguyentuio1/engineering
+/tests/             @nguyentuio1/qa @nguyentuio1/engineering
+/.github/           @nguyentuio1/devops
+/selene.toml        @nguyentuio1/security
+/wally.toml         @nguyentuio1/tech-leads
+SECURITY.md         @nguyentuio1/security
